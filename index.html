@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LifeBoost | Енергія твого дня</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 font-sans antialiased text-slate-900">
+    <nav class="bg-white/80 backdrop-blur-md sticky top-0 z-50 border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-2xl font-black tracking-tighter text-blue-600">
+                LIFE<span class="text-slate-800">BOOST</span>
+            </div>
+            
+            <a href="#order" class="hidden md:block bg-blue-600 text-white px-5 py-2 rounded-lg font-semibold hover:bg-blue-700 transition shadow-sm">
+                Замовити
+            </a>
+        </div>
+    </nav>
+
+    <header class="relative h-[calc(100vh-64px)] w-full overflow-hidden">
+        <img 
+            src="./media/hero.jpg" 
+            alt="LifeBoost Product" 
+            class="absolute inset-0 w-full h-full object-cover"
+        >
+
+        <div class="absolute inset-0 bg-gradient-to-r from-slate-900/60 via-slate-900/40 to-transparent"></div>
+
+        <div class="relative z-10 h-full max-w-7xl mx-auto px-6 flex flex-col justify-center">
+            <div class="max-w-2xl">
+                <div class="flex items-center gap-2 mb-6">
+                    <span class="w-10 h-[2px] bg-blue-500"></span>
+                    <span class="text-white uppercase tracking-widest text-sm font-bold">Новинка 2026</span>
+                </div>
+                
+                <h1 class="text-5xl md:text-7xl font-extrabold text-white mb-6 leading-[1.1]">
+                    Відчуй силу <br>
+                    <span class="text-blue-400 font-black">натуральної енергії</span>
+                </h1>
+                
+                <p class="text-lg md:text-xl text-gray-200 mb-10 leading-relaxed max-w-lg">
+                    LIFEBOOST — це збалансований комплекс вітамінів, що допомагає вашому організму залишатися в тонусі навіть під час високих навантажень.
+                </p>
+                
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="#order" class="bg-blue-600 text-white px-10 py-4 rounded-xl font-bold text-lg hover:bg-blue-700 transition-all text-center shadow-lg hover:shadow-blue-500/40">
+                        Спробувати зараз
+                    </a>
+                    <a href="#benefits" class="bg-white/10 backdrop-blur-md text-white border border-white/30 px-10 py-4 rounded-xl font-bold text-lg hover:bg-white/20 transition-all text-center">
+                        Переваги
+                    </a>
+                    <a href="#ingredients" class="bg-white/10 backdrop-blur-md text-white border border-white/30 px-10 py-4 rounded-xl font-bold text-lg hover:bg-white/20 transition-all text-center">
+                        Про склад
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="absolute -bottom-20 -right-20 w-96 h-96 bg-blue-500/20 rounded-full blur-3xl"></div>
+    </header>
+
+    <section id="benefits" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-4xl font-black text-slate-900 mb-4">Переваги, які ви відчуєте</h2>
+                <p class="text-lg text-gray-600">Ми поєднали природні ресурси та сучасні технології обробки, щоб створити продукт, який дійсно працює.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="p-8 rounded-3xl bg-blue-50 border border-blue-100 hover:shadow-xl transition-shadow">
+                    <div class="w-14 h-14 bg-blue-600 rounded-2xl flex items-center justify-center text-white mb-6 shadow-lg shadow-blue-200">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                    </div>
+                    <h3 class="font-bold text-xl mb-3">Миттєва енергія</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">Відчуйте приплив сил вже через 15-20 хвилин після прийому без "кавових" відкатів.</p>
+                </div>
+
+                <div class="p-8 rounded-3xl bg-green-50 border border-green-100 hover:shadow-xl transition-shadow">
+                    <div class="w-14 h-14 bg-green-600 rounded-2xl flex items-center justify-center text-white mb-6 shadow-lg shadow-green-200">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
+                    </div>
+                    <h3 class="font-bold text-xl mb-3">Імунний щит</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">Посилена формула вітамінів групи B та C для захисту організму в сезон вірусів.</p>
+                </div>
+
+                <div class="p-8 rounded-3xl bg-purple-50 border border-purple-100 hover:shadow-xl transition-shadow">
+                    <div class="w-14 h-14 bg-purple-600 rounded-2xl flex items-center justify-center text-white mb-6 shadow-lg shadow-purple-200">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.364-6.364l-.707-.707M6.364 18.364l-.707-.707M18.364 18.364l-.707-.707M12 18a6 6 0 100-12 6 6 0 000 12z"></path></svg>
+                    </div>
+                    <h3 class="font-bold text-xl mb-3">Концентрація</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">Покращує когнітивні функції та пам'ять, що критично для розробників та студентів.</p>
+                </div>
+
+                <div class="p-8 rounded-3xl bg-orange-50 border border-orange-100 hover:shadow-xl transition-shadow">
+                    <div class="w-14 h-14 bg-orange-600 rounded-2xl flex items-center justify-center text-white mb-6 shadow-lg shadow-orange-200">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"></path></svg>
+                    </div>
+                    <h3 class="font-bold text-xl mb-3">Глибокий сон</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">Магній у складі допомагає нервовій системі розслабитися для якісного відновлення вночі.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="ingredients" class="py-24 bg-slate-50 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                
+                <div class="relative">
+                    <div class="absolute -top-20 -left-20 w-64 h-64 bg-blue-200 rounded-full blur-3xl opacity-50"></div>
+                    <img src="./media/product-open.png" alt="Склад LifeBoost" class="relative z-10 rounded-3xl shadow-2xl">
+                    
+                    <div class="absolute -bottom-6 -right-6 bg-white p-8 rounded-2xl shadow-xl z-20 hidden md:block border border-gray-100">
+                        <p class="text-blue-600 font-black text-4xl mb-1">0%</p>
+                        <p class="text-gray-500 text-xs uppercase tracking-[0.2em] font-bold leading-tight">Синтетичних<br>стимуляторів</p>
+                    </div>
+                </div>
+
+                <div>
+                    <div class="mb-12">
+                        <h2 class="text-4xl font-black mb-6 text-slate-900 leading-tight">Мистецтво <br><span class="text-blue-600">чистого складу</span></h2>
+                        <p class="text-gray-600 text-lg leading-relaxed">
+                            Ми віримо, що справжня енергія не потребує синтетичних стимуляторів. Кожен інгредієнт у LifeBoost відібраний за принципом максимальної чистоти та доведеної ефективності.
+                        </p>
+                    </div>
+                    
+                    <div class="space-y-10">
+                        <div class="relative pl-8 border-l-2 border-blue-600/20 hover:border-blue-600 transition-colors group">
+                            <div class="absolute -left-[9px] top-0 w-4 h-4 rounded-full bg-blue-600 scale-0 group-hover:scale-100 transition-transform"></div>
+                            <h4 class="font-bold text-xl mb-2 text-slate-800 flex items-center gap-3">
+                                01. Енергія: <span class="text-blue-600">Екстракт Гуарани</span>
+                            </h4>
+                            <p class="text-gray-400 text-sm italic mb-3 underline decoration-blue-100 underline-offset-4">Paullinia cupana</p>
+                            <p class="text-gray-600 mb-4">На відміну від кави, гуаранін вивільняється поступово завдяки дубильним речовинам.</p>
+                            <div class="bg-blue-600/5 p-4 rounded-xl border border-blue-600/10">
+                                <span class="text-blue-700 font-bold text-sm uppercase tracking-wider">Результат:</span>
+                                <p class="text-slate-700 text-sm mt-1 font-medium">Стабільний рівень бадьорості протягом 5-6 годин без тремору та виснаження.</p>
+                            </div>
+                        </div>
+
+                        <div class="relative pl-8 border-l-2 border-blue-600/20 hover:border-blue-600 transition-colors group">
+                            <div class="absolute -left-[9px] top-0 w-4 h-4 rounded-full bg-blue-600 scale-0 group-hover:scale-100 transition-transform"></div>
+                            <h4 class="font-bold text-xl mb-2 text-slate-800">
+                                02. Стійкість: <span class="text-blue-600">Комплекс Адаптогенів</span>
+                            </h4>
+                            <p class="text-gray-600 mb-4">Поєднання ашваганди та елеутерококу, що працюють на клітинному рівні.</p>
+                            <div class="bg-green-600/5 p-4 rounded-xl border border-green-600/10">
+                                <span class="text-green-700 font-bold text-sm uppercase tracking-wider">Результат:</span>
+                                <p class="text-slate-700 text-sm mt-1 font-medium">Зниження рівня кортизолу. Ви залишаєтесь спокійними та продуктивними навіть у режимі дедлайнів.</p>
+                            </div>
+                        </div>
+
+                        <div class="relative pl-8 border-l-2 border-blue-600/20 hover:border-blue-600 transition-colors group">
+                            <div class="absolute -left-[9px] top-0 w-4 h-4 rounded-full bg-blue-600 scale-0 group-hover:scale-100 transition-transform"></div>
+                            <h4 class="font-bold text-xl mb-2 text-slate-800">
+                                03. Відновлення: <span class="text-blue-600">Магній Бісгліцинат</span>
+                            </h4>
+                            <p class="text-gray-600 mb-4">Хелатна форма, де іон магнію поєднаний з амінокислотою гліцином для максимального засвоєння.</p>
+                            <div class="bg-purple-600/5 p-4 rounded-xl border border-purple-600/10">
+                                <span class="text-purple-700 font-bold text-sm uppercase tracking-wider">Результат:</span>
+                                <p class="text-slate-700 text-sm mt-1 font-medium">Глибока регенерація нервової системи та швидке розслаблення м'язів під час сну.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mt-16 flex items-start gap-4 p-6 bg-white rounded-2xl border border-gray-100 shadow-sm">
+                        <div class="w-10 h-10 bg-blue-50 rounded-full flex-shrink-0 flex items-center justify-center">
+                            <svg class="w-5 h-5 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
+                        </div>
+                        <p class="text-sm text-slate-500 leading-relaxed italic">
+                            Кожна партія LifeBoost проходить незалежний лабораторний контроль якості. Ми гарантуємо відсутність штучних барвників та консервантів.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="for-whom" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-6">
+                <div class="max-w-xl">
+                    <h2 class="text-4xl md:text-5xl font-black text-slate-900 leading-tight">
+                        Кому буде <br><span class="text-blue-600">корисний продукт</span>
+                    </h2>
+                </div>
+                <p class="text-gray-500 max-w-xs text-sm uppercase tracking-widest font-bold pb-2 border-b-2 border-blue-600">
+                    Енергія для нових досягнень
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-12">
+                <div class="group">
+                    <div class="mb-6 overflow-hidden rounded-2xl bg-gray-100 aspect-[4/5] relative">
+                        <img src="./media/lifestyle-1.jpg" alt="Професіонали" class="w-full h-full object-cover transition-all duration-700 scale-105 group-hover:scale-100">
+                        <div class="absolute inset-0 bg-gradient-to-t from-slate-900/80 to-transparent opacity-60"></div>
+                        <div class="absolute bottom-6 left-6 text-white">
+                            <span class="text-xs uppercase tracking-widest opacity-80">Фокус</span>
+                            <h3 class="text-2xl font-bold">IT-спеціалісти <br>& Креатори</h3>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 leading-relaxed">
+                        Коли потрібно зберігати гостроту розуму протягом 8+ годин кодингу або дизайну без "туману" в голові та дратівливості від кави.
+                    </p>
+                </div>
+
+                <div class="group">
+                    <div class="mb-6 overflow-hidden rounded-2xl bg-gray-100 aspect-[4/5] relative">
+                        <img src="./media/lifestyle-2.jpg" alt="Активний спосіб життя" class="w-full h-full object-cover transition-all duration-700 scale-105 group-hover:scale-100">
+                        <div class="absolute inset-0 bg-gradient-to-t from-slate-900/80 to-transparent opacity-60"></div>
+                        <div class="absolute bottom-6 left-6 text-white">
+                            <span class="text-xs uppercase tracking-widest opacity-80">Стійкість</span>
+                            <h3 class="text-2xl font-bold">Мешканці <br>мегаполісів</h3>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 leading-relaxed">
+                        Для тих, хто живе в режимі "дім-робота-спорт" і потребує ресурсу, щоб залишатися активним навіть після завершення робочого дня.
+                    </p>
+                </div>
+
+                <div class="group">
+                    <div class="mb-6 overflow-hidden rounded-2xl bg-gray-100 aspect-[4/5] relative">
+                        <img src="./media/lifestyle-3.jpg" alt="Навчання" class="w-full h-full object-cover transition-all duration-700 scale-105 group-hover:scale-100">
+                        <div class="absolute inset-0 bg-gradient-to-t from-slate-900/80 to-transparent opacity-60"></div>
+                        <div class="absolute bottom-6 left-6 text-white">
+                            <span class="text-xs uppercase tracking-widest opacity-80">Пам'ять</span>
+                            <h3 class="text-2xl font-bold">Під час високих <br>навантажень</h3>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 leading-relaxed">
+                        Студентам під час сесій або лідерам думок під час запусків проектів. Допомагає засвоювати великі обсяги інформації.
+                    </p>
+                </div>
+            </div>
+
+            <div class="mt-20 p-8 md:p-12 bg-slate-900 rounded-[2rem] text-white flex flex-col md:flex-row items-center justify-between gap-8">
+                <div class="max-w-md text-center md:text-left">
+                    <h4 class="text-2xl font-bold mb-2">Відчуваєте постійну втому?</h4>
+                    <p class="text-slate-400">LifeBoost допомагає відновити природний ритм енергії, не виснажуючи резерви організму.</p>
+                </div>
+                <a href="#order" class="bg-white text-slate-900 px-8 py-4 rounded-xl font-black hover:bg-blue-600 hover:text-white transition-all duration-300">
+                    Спробувати LifeBoost
+                </a>
+            </div>
+        </div>
+    </section>
+    <section id="faq" class="py-24 bg-white">
+        <div class="max-w-4xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-black text-slate-900 mb-4">Відповіді на запитання</h2>
+                <p class="text-gray-500">Все, що вам варто знати про LifeBoost для максимального результату</p>
+            </div>
+
+            <div class="space-y-4">
+                <div class="border border-gray-100 rounded-2xl overflow-hidden transition-all hover:border-blue-200 shadow-sm">
+                    <button class="w-full p-6 text-left flex justify-between items-center bg-white group" onclick="toggleFaq(this)">
+                        <span class="font-bold text-lg text-slate-800 group-hover:text-blue-600 transition-colors">Як правильно приймати LifeBoost?</span>
+                        <svg class="w-6 h-6 text-slate-400 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </button>
+                    <div class="max-h-0 overflow-hidden transition-all duration-300 ease-in-out bg-slate-50">
+                        <div class="p-6 text-gray-600 leading-relaxed border-t border-gray-100">
+                            Рекомендовано приймати по 1-2 капсули в першій половині дня під час або після їжі. Завдяки екстракту гуарани, енергія вивільняється поступово, тому ви будете відчувати бадьорість протягом усього робочого дня.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="border border-gray-100 rounded-2xl overflow-hidden transition-all hover:border-blue-200 shadow-sm">
+                    <button class="w-full p-6 text-left flex justify-between items-center bg-white group" onclick="toggleFaq(this)">
+                        <span class="font-bold text-lg text-slate-800 group-hover:text-blue-600 transition-colors">Чи викликає продукт звикання або "відкат"?</span>
+                        <svg class="w-6 h-6 text-slate-400 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </button>
+                    <div class="max-h-0 overflow-hidden transition-all duration-300 ease-in-out bg-slate-50">
+                        <div class="p-6 text-gray-600 leading-relaxed border-t border-gray-100">
+                            Ні. На відміну від синтетичних енергетиків, LifeBoost базується на натуральних адаптогенах та магнії. Він підтримує ваші наднирники, а не виснажує їх, тому після завершення дії ви не відчуєте різкого занепаду сил.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="border border-gray-100 rounded-2xl overflow-hidden transition-all hover:border-blue-200 shadow-sm">
+                    <button class="w-full p-6 text-left flex justify-between items-center bg-white group" onclick="toggleFaq(this)">
+                        <span class="font-bold text-lg text-slate-800 group-hover:text-blue-600 transition-colors">Чи можна поєднувати з кавою?</span>
+                        <svg class="w-6 h-6 text-slate-400 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </button>
+                    <div class="max-h-0 overflow-hidden transition-all duration-300 ease-in-out bg-slate-50">
+                        <div class="p-6 text-gray-600 leading-relaxed border-t border-gray-100">
+                            Оскільки LifeBoost вже містить природний кофеїн з гуарани, ми рекомендуємо обмежити споживання кави в перші дні прийому, щоб оцінити реакцію організму. Для більшості користувачів продукт повністю замінює потребу в каві.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="border border-gray-100 rounded-2xl overflow-hidden transition-all hover:border-blue-200 shadow-sm">
+                    <button class="w-full p-6 text-left flex justify-between items-center bg-white group" onclick="toggleFaq(this)">
+                        <span class="font-bold text-lg text-slate-800 group-hover:text-blue-600 transition-colors">Коли я відчую перший ефект?</span>
+                        <svg class="w-6 h-6 text-slate-400 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </button>
+                    <div class="max-h-0 overflow-hidden transition-all duration-300 ease-in-out bg-slate-50">
+                        <div class="p-6 text-gray-600 leading-relaxed border-t border-gray-100">
+                            М'який приплив енергії відчувається вже через 20-30 хвилин. Проте робота адаптогенів (ашваганда, елеутерокок) має накопичувальний ефект — максимальна стійкість до стресу досягається після 7-10 днів регулярного прийому.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        function toggleFaq(button) {
+            const content = button.nextElementSibling;
+            const icon = button.querySelector('svg');
+            
+            if (content.style.maxHeight) {
+                content.style.maxHeight = null;
+                icon.style.transform = 'rotate(0deg)';
+            } else {
+                content.style.maxHeight = content.scrollHeight + "px";
+                icon.style.transform = 'rotate(180deg)';
+            }
+        }
+    </script>
+    <footer id="order" class="relative bg-slate-950 text-white pt-24 pb-12 overflow-hidden">
+        <div class="absolute top-0 left-1/2 -translate-x-1/2 w-full h-px bg-gradient-to-r from-transparent via-blue-500/50 to-transparent"></div>
+        <div class="absolute -top-24 -right-24 w-96 h-96 bg-blue-600/10 rounded-full blur-[120px]"></div>
+
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid lg:grid-cols-12 gap-16 items-start">
+                
+                <div class="lg:col-span-5">
+                    <div class="relative group">
+                        <div class="absolute -inset-1 bg-gradient-to-r from-blue-600 to-cyan-500 rounded-3xl blur opacity-25 group-hover:opacity-40 transition duration-1000"></div>
+                        <div class="relative bg-slate-900 border border-white/5 p-8 md:p-10 rounded-3xl shadow-2xl">
+                            <h3 class="text-3xl font-black mb-2">Готові до змін?</h3>
+                            <p class="text-slate-400 mb-8">Залиште контакти, і ми допоможемо підібрати індивідуальний курс енергії.</p>
+                            
+                            <form class="space-y-4">
+                                <div class="relative">
+                                    <input type="text" placeholder="Ваше ім'я" class="w-full p-4 bg-white/5 border border-white/10 rounded-xl focus:border-blue-500 focus:ring-1 focus:ring-blue-500 outline-none transition-all placeholder:text-slate-500">
+                                </div>
+                                <div class="relative">
+                                    <input type="tel" placeholder="+38 (0__) ___ __ __" class="w-full p-4 bg-white/5 border border-white/10 rounded-xl focus:border-blue-500 focus:ring-1 focus:ring-blue-500 outline-none transition-all placeholder:text-slate-500">
+                                </div>
+                                <button class="w-full bg-blue-600 hover:bg-blue-500 text-white py-4 rounded-xl font-bold text-lg transition-all shadow-lg shadow-blue-600/20 active:scale-[0.98]">
+                                    Оформити замовлення
+                                </button>
+                            </form>
+                            <p class="text-[10px] text-center text-slate-500 mt-4 uppercase tracking-widest">Гарантуємо конфіденційність даних</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-7 grid md:grid-cols-2 gap-12">
+                    
+                    <div>
+                        <h4 class="text-sm uppercase tracking-[0.2em] font-bold text-blue-500 mb-8">Ваш шлях до енергії</h4>
+                        <div class="space-y-8">
+                            <div class="flex gap-4">
+                                <span class="text-slate-700 font-black text-2xl">01</span>
+                                <div>
+                                    <p class="font-bold text-white">Швидка обробка</p>
+                                    <p class="text-slate-400 text-sm">Менеджер зв'яжеться протягом 15 хвилин.</p>
+                                </div>
+                            </div>
+                            <div class="flex gap-4">
+                                <span class="text-slate-700 font-black text-2xl">02</span>
+                                <div>
+                                    <p class="font-bold text-white">Доставка</p>
+                                    <p class="text-slate-400 text-sm">Відправка Новою Поштою у день замовлення.</p>
+                                </div>
+                            </div>
+                            <div class="flex gap-4">
+                                <span class="text-slate-700 font-black text-2xl">03</span>
+                                <div>
+                                    <p class="font-bold text-white">Консультація</p>
+                                    <p class="text-slate-400 text-sm">Безкоштовний супровід нутриціолога.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-col justify-between h-full">
+                        <div>
+                            <h4 class="text-sm uppercase tracking-[0.2em] font-bold text-blue-500 mb-8">Наші контакти</h4>
+                            <div class="space-y-4">
+                                <a href="tel:+380000000000" class="block text-2xl font-light hover:text-blue-400 transition-colors">0 800 33 44 55</a>
+                                <p class="text-slate-400">Київ, вул. Наукова, 12<br>Пн-Нд: 09:00 — 21:00</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-20 pt-8 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-6">
+                <div class="text-2xl font-black tracking-tighter text-blue-500">
+                    LIFE<span class="text-white">BOOST</span>
+                </div>
+                <div class="flex gap-8 text-xs font-bold uppercase tracking-widest text-slate-500">
+                    <a href="#" class="hover:text-white transition-colors">Політика конфіденційності</a>
+                    <a href="#" class="hover:text-white transition-colors">Публічна оферта</a>
+                </div>
+                <p class="text-slate-600 text-xs tracking-wide">
+                    © 2026 LifeBoost. Science + Nature Synergy.
+                </p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
